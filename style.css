@@ -1,0 +1,69 @@
+/* Reset some default spacing */
+*{
+    margin: 0;
+    padding: o;
+    box-sizing: border-box;
+}
+/* Body styling */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+}
+/* Header/Navbar */
+.header{
+    background-color: #DEB887;
+    color: white;
+    padding: 20px;
+}
+/*Navbar link */
+.Navbar{
+    position: relative;
+    padding: 15px 20px;
+    background: rgba(red, green, blue, alpha);
+    border-radius: 60px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    border: o.5px solid #ccc;
+}
+/* Links styling */
+.Navlinks a{
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+}
+.Navlinks a:hover{
+    text-decoration: text-underline-position;
+}
+/* BLOG */
+.blog-section{
+    text-align: center;
+    margin-top: 30px;
+}
+/* BUTTON */
+button{
+    background: #084cd6;
+    color: aqua;
+    padding: 10px;
+    border: none;
+    border-radius: none;
+    cursor: pointer;
+}
+button :hover{
+    background: #084cd6;
+}
+/* Different colors for section */
+#Home{
+    background-color: lightblue;
+}
+#service{
+    background-color: lightgreen;
+}
+#About{
+    background-color: lightyellow;
+}
+#Contact{
+    background-color: lightpink;
+}
+#Blog{
+    background-color: lightpink;
+}
